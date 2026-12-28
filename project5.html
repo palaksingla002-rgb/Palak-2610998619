@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Box Model Demo</title>
+
+  <style>
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #eef2ff;
+      color: #26324a;
+      margin: 2rem;
+    }
+
+    h1 {
+      color: #3730a3;
+      text-align: center;
+      text-decoration: underline;
+      text-decoration-color: #818cf8;
+      margin-bottom: 35px;
+    }
+
+    .card {
+      width: 70%;
+      background: #ffffff;
+      border: 3px solid #4338ca;
+      padding: 1.5rem;
+      margin: 2rem auto;
+      box-sizing: border-box;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(55, 48, 163, 0.12);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(55, 48, 163, 0.2);
+    }
+
+    .card h2 {
+      color: #4338ca;
+      margin-top: 0;
+    }
+
+    .card p {
+      font-size: 1em;
+      line-height: 1.8;
+    }
+
+    .small-note {
+      font-size: 0.9rem;
+      color: #0f766e;
+      background: #ccfbf1;
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .pixel-box {
+      background: #ede9fe;
+      border: 2px dashed #7c3aed;
+      padding: 12px;
+      margin-top: 16px;
+      width: 240px;
+      border-radius: 10px;
+      color: #4c1d95;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        margin: 1rem;
+      }
+
+      .card {
+        width: 100%;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+
+      .pixel-box {
+        width: 100%;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>CSS Formatting and Box Model</h1>
+
+  <div class="card">
+
+    <h2>Understanding the Box Model</h2>
+
+    <p>
+      Every HTML element is represented as a rectangular box.
+    </p>
+
+    <p class="small-note">
+      This note uses rem for its font size.
+    </p>
+
+    <div class="pixel-box">
+      This box uses pixel-based spacing.
+    </div>
+
+  </div>
+
+</body>
+</html>

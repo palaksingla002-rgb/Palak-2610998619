@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Flexbox Navigation</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      background: #202b46;
+      padding: 14px 5%;
+    }
+    .brand { color: white; font-size: 1.3rem; font-weight: bold; }
+    .nav-links { display: flex; align-items: center; gap: 18px; }
+    .nav-links a { color: white; text-decoration: none; }
+    .content { padding: 30px 5%; }
+    @media (max-width: 600px) {
+      .navbar { flex-direction: column; gap: 12px; }
+      .nav-links { flex-direction: column; gap: 10px; }
+      .content { padding: 20px 4%; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">MyWebsite</div>
+    <div class="nav-links">
+      <a href="#home">Home</a><a href="#about">About</a>
+      <a href="#services">Services</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <main class="content" id="home">
+    <h1>Responsive Web Design</h1>
+    <p>Resize the browser window to see the layout adapt.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Interactive Effects</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+      color: #1e293b;
+      min-height: 100vh;
+    }
+
+    h1 {
+      color: #1e1b4b;
+      font-size: 34px;
+      margin-bottom: 40px;
+    }
+
+    .action-button {
+      border: 0;
+      border-radius: 12px;
+      padding: 15px 35px;
+      background: linear-gradient(135deg, #4338ca, #6366f1);
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(67, 56, 202, 0.25);
+      transition: transform .25s, background .25s, box-shadow .25s;
+    }
+
+    .action-button:hover {
+      background: linear-gradient(135deg, #1e1b4b, #3730a3);
+      transform: scale(1.08);
+      box-shadow: 0 10px 25px rgba(30, 27, 75, 0.3);
+    }
+
+    .action-button:active {
+      transform: scale(.96);
+    }
+
+    .action-button::after {
+      content: "  →";
+      font-weight: bold;
+    }
+
+    .notice {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 18px 25px;
+      background: white;
+      border-left: 5px solid #6366f1;
+      border-radius: 10px;
+      color: #475569;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+      animation: fadeIn 1.2s ease-in;
+    }
+
+    .notice::before {
+      content: "Tip: ";
+      font-weight: bold;
+      color: #4338ca;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 60px 15px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .notice {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>CSS Hover and Animation Demo</h1>
+
+  <button class="action-button">Explore</button>
+
+  <p class="notice">
+    Move the pointer over the button to see the effect.
+  </p>
+
+</body>
+</html>
